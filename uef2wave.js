@@ -26,6 +26,7 @@
 
 
 var uef2wave = function(uefData, baud, sampleRate, stopCycles, phase, carrier){
+  "use strict";
   this.uefData = uefData;
 
   // check if the UEF is in fact zipped
