@@ -7,7 +7,7 @@ Just connect your computer's cassette port to the headphone socket on a laptop o
 Usage
 -----
 
-PlayUEF is ready to use immediately, for free, linked to over 1000 games, at http://playuef.8bitkick.cc
+PlayUEF is ready to use immediately, for free, at http://playuef.8bitkick.cc
 
 
 
@@ -36,7 +36,7 @@ Known issues on some versions of IE and Android browsers (e.g. UC browser), to b
 URL parameters
 --------------
 
-* No parameters defaults to loading Acorn Electron Arcadians.
+* No parameters prompts for a local UEF file.
 
 * `FILE=<string>` URL to UEF file or zip containing UEF
 
@@ -68,7 +68,7 @@ Faster Loading
 --------------
 Converting to digital audio means loading can be faster than tape (due to hardware limits on the Electron's cassette interface only about 35% faster so far).
 
-Loading times for Acorn Electron Arcadians (YMMV)
+Loading times for a typical Acorn Electron game (YMMV)
 
 * 245 secs - 1200 baud default
 * 190 secs - &TURBO=1

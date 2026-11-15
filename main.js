@@ -18,7 +18,7 @@ var PlayUEF = function() {
   // Get URL parameters
   var url = new URL(location.href);
   var LOW  = url.searchParams.get("LOW") || 1200; // frequency for zeros
-  var FILE  = url.searchParams.get("FILE") || "tapes/Arcadians_E.zip"; // Loads Electron Arcadians locally by default
+  var FILE  = url.searchParams.get("FILE"); // no FILE: prompt for a local file
   var TURBO = url.searchParams.get("TURBO") || 0;
   var PHASE = url.searchParams.get("PHASE") || 180;
   var LOCAL = url.searchParams.get("LOCAL") || false;
@@ -114,7 +114,7 @@ var PlayUEF = function() {
 
    } else {
     // Kick-off player with local or downloaded UEF file
-    (LOCAL=="true") ? loadLocal(startPlayer) : download(FILE,startPlayer);
+    (LOCAL=="true" || !FILE) ? loadLocal(startPlayer) : download(FILE,startPlayer);
   }
 }
 
